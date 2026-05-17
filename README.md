@@ -33,7 +33,7 @@ Python · pandas · Prophet · XGBoost · scikit-learn · matplotlib
 
 ```bash
 pip install pandas prophet xgboost scikit-learn matplotlib
-jupyter notebook "Challenge_NicolasTamara.ipynb"
+jupyter notebook "AnalysisNicolasTamara.ipynb"
 ```
 
 ---
